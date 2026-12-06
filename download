@@ -1,4 +1,0 @@
-data/
-.venv/
-backtest_out/
-__pycache__/
