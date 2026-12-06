@@ -1,0 +1,2 @@
+# Keep shell scripts with Unix line endings on every platform (bash fails on CRLF)
+*.sh text eol=lf
